@@ -1,50 +1,100 @@
-# Welcome to your Expo app 👋
+# Navigation App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native application demonstrating advanced navigation patterns using Expo Router, including tab navigation, stack navigation, and modals.
 
-## Get started
+## Description
 
-1. Install dependencies
+This Expo-based React Native app showcases various navigation techniques with Expo Router. It features a tab-based navigation system with multiple screens, modal presentations, and theme support (light/dark mode).
 
-   ```bash
+## Features
+
+- Tab-based navigation with multiple screens (Home, Recipe, Cookies)
+- Stack navigation with modal support
+- Theme provider with dark/light mode support
+- Haptic feedback integration
+- TypeScript support
+- Cross-platform support (iOS, Android, Web)
+
+## Installation
+
+1. Ensure you have Node.js and npm installed.
+2. Install Expo CLI globally:
+   ```
+   npm install -g @expo/cli
+   ```
+3. Clone or download this repository.
+4. Navigate to the project directory:
+   ```
+   cd navigation-app
+   ```
+5. Install dependencies:
+   ```
    npm install
    ```
 
-2. Start the app
+## Usage
 
-   ```bash
-   npx expo start
+1. Start the Expo development server:
+   ```
+   npm start
+   ```
+2. Use the Expo Go app on your mobile device to scan the QR code, or run on an emulator/simulator.
+3. For web:
+   ```
+   npm run web
+   ```
+4. For Android:
+   ```
+   npm run android
+   ```
+5. For iOS:
+   ```
+   npm run ios
    ```
 
-In the output, you'll find options to open the app in a
+## Technologies Used
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- Expo Router (for navigation)
+- React Navigation (bottom tabs, drawer, elements)
+- TypeScript
+- React Native Reanimated
+- React Native Gesture Handler
+- Expo Vector Icons
+- Expo Haptics
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Project Structure
 
-## Get a fresh project
+- `app/`: Expo Router pages and layouts
+  - `_layout.tsx`: Root layout with theme provider
+  - `(tabs)/`: Tab navigation group
+    - `_layout.tsx`: Tab layout
+    - `index.tsx`: Home tab
+    - `recipe.tsx`: Recipe tab
+    - `cookies.tsx`: Cookies tab
+  - `modal.tsx`: Modal screen
+- `components/`: Reusable components
+- `constants/`: App constants
+- `hooks/`: Custom hooks (color scheme)
+- `assets/images/`: Images
+- `scripts/`: Utility scripts
 
-When you're ready, run:
+## Scripts
 
-```bash
-npm run reset-project
-```
+- `npm start`: Start the development server
+- `npm run reset-project`: Reset to a blank project
+- `npm run lint`: Run ESLint
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Contributing
 
-## Learn more
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Run linting: `npm run lint`
+5. Test thoroughly
+6. Submit a pull request
 
-To learn more about developing your project with Expo, look at the following resources:
+## License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project is licensed under the MIT License.
